@@ -1,0 +1,12 @@
+# Core LangChain
+langchain
+langchain-community
+langchain-ollama
+
+# API server
+fastapi
+uvicorn
+requests
+
+# Env management (optional, for API keys later)
+python-dotenv
